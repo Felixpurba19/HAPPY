@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Birthday Teng Teng</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: #fdfdfb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Courier New", monospace;
+  }
+
+  .paper {
+    width: 90%;
+    max-width: 600px;
+    height: 350px;
+    background: #fff;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* handwriting text */
+  .text {
+    font-size: 28px;
+    white-space: nowrap;
+    overflow: hidden;
+    border-right: 2px solid #555;
+    width: 0;
+    animation: typing 5s steps(40) forwards,
+               blink 1s infinite;
+  }
+
+  @keyframes typing {
+    to { width: 100%; }
+  }
+
+  @keyframes blink {
+    50% { border-color: transparent; }
+  }
+
+  /* doodles */
+  .doodle {
+    position: absolute;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+  }
+
+  @keyframes fadeIn {
+    to { opacity: 1; }
+  }
+
+  .heart {
+    bottom: 40px;
+    left: 50px;
+    font-size: 26px;
+    animation: pulse 2s infinite;
+    animation-delay: 5s;
+  }
+
+  @keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+
+  .sparkle {
+    top: 40px;
+    right: 60px;
+    font-size: 20px;
+    animation: blinkSparkle 3s infinite;
+    animation-delay: 6s;
+  }
+
+  @keyframes blinkSparkle {
+    0%,100% { opacity: 0.2; }
+    50% { opacity: 1; }
+  }
+
+  .cake {
+    bottom: 40px;
+    right: 40px;
+    font-size: 28px;
+    animation: float 4s ease-in-out infinite;
+    animation-delay: 7s;
+  }
+
+  @keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  .line {
+    top: 200px;
+    left: 120px;
+    font-size: 40px;
+    opacity: 0.2;
+    animation: wave 5s infinite;
+    animation-delay: 8s;
+  }
+
+  @keyframes wave {
+    0%,100% { transform: rotate(0deg); }
+    50% { transform: rotate(2deg); }
+  }
+</style>
+</head>
+
+<body>
+  <div class="paper">
+    <div class="text">Happy Birthday, Teng Teng 🎂</div>
+
+    <div class="doodle heart">♡</div>
+    <div class="doodle sparkle">✦ ✧</div>
+    <div class="doodle cake">🎂</div>
+    <div class="doodle line">〰〰</div>
+  </div>
+</body>
+</html>
